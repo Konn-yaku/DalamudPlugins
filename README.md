@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/Konn-yaku/DalamudPlugins/main/pluginmaster.jso
 
 | 插件 | 内部名称 | 当前版本 | 本库提供的内容 | 源码 |
 | --- | --- | --- | --- | --- |
-| POV+ Enhanced | `PovPlus` | `1.8.9.2` | 步行越肩的战斗镜头按一次函数映射到原生 `1.50～20.00 m` 视距并支持战斗滚轮缩放；越肩左键自由观察在松开后保持当前朝向，不再自动回正 | [Konn-yaku/POVPlus](https://github.com/Konn-yaku/POVPlus/tree/feature/initial-setup) |
+| POV+ Enhanced | `PovPlus` | `1.8.9.2` | 登录后自动进入越肩（每次登录只判定一次）；战斗镜头映射到原生 `1.50～20.00 m` 并支持战斗滚轮缩放；越肩左键自由观察松开后保持当前朝向 | [Konn-yaku/POVPlus](https://github.com/Konn-yaku/POVPlus/tree/feature/initial-setup) |
 | XIV Combo Expanded | `XIVComboExpanded` | `2.0.6.3` | 所有自用分支的整合版：五职业低等级技能回退，以及黑魔法师 6 层星极火／灵极冰时 AoE 连招使用 Flare Star | [Konn-yaku/XIVComboExpanded](https://github.com/Konn-yaku/XIVComboExpanded/tree/integration/local) |
 
 ## 安装注意事项
@@ -30,5 +30,5 @@ https://raw.githubusercontent.com/Konn-yaku/DalamudPlugins/main/pluginmaster.jso
 
 ## 当前下载地址
 
-- POV+ Enhanced：[PovPlus-Enhanced-1.8.9.2-konn.2.zip](https://github.com/Konn-yaku/POVPlus/releases/download/v1.8.9.2-konn.2/PovPlus-Enhanced-1.8.9.2-konn.2.zip)
+- POV+ Enhanced：[PovPlus-Enhanced-1.8.9.2-konn.3.zip](https://github.com/Konn-yaku/POVPlus/releases/download/v1.8.9.2-konn.3/PovPlus-Enhanced-1.8.9.2-konn.3.zip)
 - XIV Combo Expanded：[XIVComboExpanded-2.0.6.3.zip](https://github.com/Konn-yaku/XIVComboExpanded/releases/download/v2.0.6.3-konn/XIVComboExpanded-2.0.6.3.zip)
