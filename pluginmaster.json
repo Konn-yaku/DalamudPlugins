@@ -1,0 +1,72 @@
+[
+  {
+    "Author": "Tiraesias; Enhanced fork: pascalial98-hue; Konn-yaku custom build",
+    "Name": "POV+ Enhanced",
+    "InternalName": "PovPlus",
+    "AssemblyVersion": "1.8.9.2",
+    "Description": "第一人称可见身体，越肩可自由观察，支持镜头预设。\nSee your body in first person, look around in shoulder view, and save camera presets.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Konn-yaku/POVPlus",
+    "Tags": [
+      "POV",
+      "camera",
+      "first person",
+      "第一人称",
+      "shoulder camera",
+      "越肩"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "第一人称可见身体，越肩可自由观察，支持镜头预设。 / See your body in first person, look around in shoulder view, and save camera presets.",
+    "Changelog": "Konn-yaku build 1.8.9.2\n- 步行越肩的战斗镜头改为一次函数区间映射，将平时越肩滚轮范围映射到游戏原生第三人称 1.50～20.00 m，并支持战斗中滚轮拉近、拉远。\n- The on-foot combat camera maps the shoulder wheel range onto the native 1.50–20.00 m third-person range and supports wheel zoom during combat.",
+    "AcceptsFeedback": false,
+    "IconUrl": "https://raw.githubusercontent.com/Konn-yaku/POVPlus/feature/initial-setup/docs/images/povplus-enhanced-icon-v1.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/Konn-yaku/POVPlus/feature/initial-setup/docs/images/povplus-enhanced-store-preview-v2.png"
+    ],
+    "TestingAssemblyVersion": null,
+    "TestingDalamudApiLevel": null,
+    "DownloadLinkInstall": "https://github.com/Konn-yaku/POVPlus/releases/download/v1.8.9.2-konn/PovPlus-Enhanced-1.8.9.2.zip",
+    "DownloadLinkUpdate": "https://github.com/Konn-yaku/POVPlus/releases/download/v1.8.9.2-konn/PovPlus-Enhanced-1.8.9.2.zip",
+    "DownloadLinkTesting": null,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1797754125
+  },
+  {
+    "Author": "attick, daemitus, Khayle; Konn-yaku integrated build",
+    "Name": "XIV Combo Expanded",
+    "InternalName": "XIVComboExpanded",
+    "AssemblyVersion": "2.0.6.3",
+    "Description": "This plugin condenses combos and mutually exclusive abilities onto a single button. For example, a 1-2-3 combo would become 1-1-1.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Konn-yaku/XIVComboExpanded",
+    "Tags": [
+      "combo",
+      "xivcombo",
+      "expanded",
+      "pcombo"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Condenses combos and mutually exclusive abilities onto a single button.",
+    "Changelog": "Konn-yaku integrated build 2.0.6.3\n- 合并所有自用功能分支：五职业低等级技能回退，以及黑魔法师 6 层星极火/灵极冰时 AoE 连招使用 Flare Star。\n- Includes all personal branches: level-sync fallbacks for five jobs and Black Mage AoE Flare Star at 6 Astral Soul stacks.",
+    "AcceptsFeedback": false,
+    "IconUrl": "https://raw.githubusercontent.com/Konn-yaku/XIVComboExpanded/integration/local/res/icon.png",
+    "ImageUrls": [],
+    "TestingAssemblyVersion": null,
+    "TestingDalamudApiLevel": null,
+    "DownloadLinkInstall": "https://github.com/Konn-yaku/XIVComboExpanded/releases/download/v2.0.6.3-konn/XIVComboExpanded-2.0.6.3.zip",
+    "DownloadLinkUpdate": "https://github.com/Konn-yaku/XIVComboExpanded/releases/download/v2.0.6.3-konn/XIVComboExpanded-2.0.6.3.zip",
+    "DownloadLinkTesting": null,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1797754134
+  }
+]
