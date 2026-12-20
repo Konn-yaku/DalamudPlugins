@@ -21,7 +21,7 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "Punchline": "第一人称可见身体，越肩可自由观察，支持镜头预设。 / See your body in first person, look around in shoulder view, and save camera presets.",
-    "Changelog": "Konn-yaku build 1.8.9.2\n- 步行越肩的战斗镜头改为一次函数区间映射，将平时越肩滚轮范围映射到游戏原生第三人称 1.50～20.00 m，并支持战斗中滚轮拉近、拉远。\n- The on-foot combat camera maps the shoulder wheel range onto the native 1.50–20.00 m third-person range and supports wheel zoom during combat.",
+    "Changelog": "Konn-yaku build 1.8.9.2 rev.2\n- 越肩左键自由观察：按住时镜头自由转动并保持原移动方向，松开后保持当前朝向，不再自动回正。\n- 步行越肩的战斗镜头改为一次函数区间映射，将平时越肩滚轮范围映射到游戏原生第三人称 1.50～20.00 m，并支持战斗中滚轮拉近、拉远。\n- Shoulder free look now keeps the camera orientation after LMB release. Combat wheel zoom is mapped onto the native 1.50–20.00 m range.",
     "AcceptsFeedback": false,
     "IconUrl": "https://raw.githubusercontent.com/Konn-yaku/POVPlus/feature/initial-setup/docs/images/povplus-enhanced-icon-v1.png",
     "ImageUrls": [
@@ -29,12 +29,12 @@
     ],
     "TestingAssemblyVersion": null,
     "TestingDalamudApiLevel": null,
-    "DownloadLinkInstall": "https://github.com/Konn-yaku/POVPlus/releases/download/v1.8.9.2-konn/PovPlus-Enhanced-1.8.9.2.zip",
-    "DownloadLinkUpdate": "https://github.com/Konn-yaku/POVPlus/releases/download/v1.8.9.2-konn/PovPlus-Enhanced-1.8.9.2.zip",
+    "DownloadLinkInstall": "https://github.com/Konn-yaku/POVPlus/releases/download/v1.8.9.2-konn.2/PovPlus-Enhanced-1.8.9.2-konn.2.zip",
+    "DownloadLinkUpdate": "https://github.com/Konn-yaku/POVPlus/releases/download/v1.8.9.2-konn.2/PovPlus-Enhanced-1.8.9.2-konn.2.zip",
     "DownloadLinkTesting": null,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797754125
+    "LastUpdate": 1797754905
   },
   {
     "Author": "attick, daemitus, Khayle; Konn-yaku integrated build",
