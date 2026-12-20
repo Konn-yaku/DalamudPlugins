@@ -68,5 +68,38 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": 1797754134
+  },
+  {
+    "Author": "FirstMelody; Konn-yaku personal build",
+    "Name": "SodiumXIV",
+    "InternalName": "SodiumXIV",
+    "AssemblyVersion": "0.17.12.0",
+    "Description": "输入 /sodium 设置超分、补帧与无边框 Flip。支持前后台独立限帧、服务器信息栏帧率与 GPU 占用、性能浮窗及 DLSS 更新与恢复。第三方运行库需单独下载。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Konn-yaku/SodiumXIV",
+    "Tags": [
+      "DLSS",
+      "XeSS",
+      "FSR",
+      "FPS"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "DLSS 与 XeSS 超分、FSR FG、XeFG、DLSS FG 与 CUDA XeFG 插帧、无边框 Flip。",
+    "Changelog": "Konn-yaku personal build 0.17.12 rev.1\n- 修复原窗口 FSR FG 兼容模式重登后不自动恢复：重建确认期间重复成功的 SelectMode 不再清零连续画面进度。\n- RTX 3060 Laptop 实机验证：3 次重建均自动确认并恢复补帧，SelectMode 成功 29/50/53 次，重复 28/49/52 次保留了进度，测试会话无警告或错误。\n- Personal build of fix/dlss-rebuild-confirmation (f8cc1fa). Upstream official v0.17.12 independently implemented a broader fix; do not enable both.",
+    "AcceptsFeedback": false,
+    "IconUrl": "https://raw.githubusercontent.com/Konn-yaku/SodiumXIV/fix/dlss-rebuild-confirmation/assets/icon.png",
+    "ImageUrls": [],
+    "TestingAssemblyVersion": null,
+    "TestingDalamudApiLevel": null,
+    "DownloadLinkInstall": "https://github.com/Konn-yaku/SodiumXIV/releases/download/v0.17.12-konn.1/SodiumXIV-0.17.12-konn.1.zip",
+    "DownloadLinkUpdate": "https://github.com/Konn-yaku/SodiumXIV/releases/download/v0.17.12-konn.1/SodiumXIV-0.17.12-konn.1.zip",
+    "DownloadLinkTesting": null,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1797784434
   }
 ]
