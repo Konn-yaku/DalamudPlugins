@@ -12,6 +12,12 @@ https://raw.githubusercontent.com/Konn-yaku/DalamudPlugins/main/pluginmaster.jso
 
 保存后输入 `/xlplugins` 打开或刷新插件安装器，搜索 **POV+ Enhanced**、**XIV Combo Expanded** 或 **I-Ching-GL Fix** 即可安装。
 
+如果 `raw.githubusercontent.com` 临时不可用（例如 GitHub 返回 503），可以在自定义插件仓库中改用内容相同的 jsDelivr 镜像地址：
+
+```text
+https://cdn.jsdelivr.net/gh/Konn-yaku/DalamudPlugins@main/pluginmaster.json
+```
+
 索引文件为 [pluginmaster.json](pluginmaster.json)。它只保存插件元数据和下载地址；实际安装包存放在各插件的 GitHub Release 中。
 
 ## 收录的插件
